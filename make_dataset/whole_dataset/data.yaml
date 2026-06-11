@@ -1,0 +1,5 @@
+path: /home/z/Study/ultralytics/make_dataset/whole_dataset
+train: images/train
+val: images/val
+nc: 2
+names: ['mouse', 'cup']
